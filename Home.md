@@ -4,8 +4,8 @@ Welcome to the Bopify wiki!
 
 [Schema](Schema)
 
-[Sample State](sample)
+[Sample State](Sample State)
 
-[Backend Routes](bRoutes)
+[Backend Routes](Backend Routes)
 
-[Frontend Routes](fRoutes)
+[Frontend Routes](Frontend Routes)
