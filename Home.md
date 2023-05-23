@@ -1,5 +1,7 @@
 Welcome to the Bopify wiki!
 
+# Proposal
+
 [MVP List](MVP)
 
 [Schema](Schema)
