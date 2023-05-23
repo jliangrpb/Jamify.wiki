@@ -11,7 +11,7 @@
 |` updated_at  `    | datetime  | not null                  |
 * 'has_many playlists'
 
-## 'playlists'
+## `playlists`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -20,5 +20,5 @@
 | `user_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
-* 'user_id' is a foreign key pointing to 'user'
-* 'belongs_to user'
+* `user_id` is a foreign key pointing to `user`
+* `belongs_to user`
