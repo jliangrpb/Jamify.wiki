@@ -2,6 +2,8 @@ Welcome to the Jamify wiki!
 
 # Proposal
 
+[Jamify](livelink)
+
 [MVP List](MVP)
 
 [Schema](Schema)
