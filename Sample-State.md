@@ -29,12 +29,12 @@
             1: {
                 id: 1,
                 title: "HEADBANG",
-                creator_id: 1
+                artist_id: 1
             },
             2: {
                 id: 2,
                 title: "UWU",
-                creator_id: 2
+                artist_id: 2
             }
         },
         playlist_songs: {
@@ -52,13 +52,13 @@
         albums: {
             1: {
                 id: 1,
-                title: "ONYX",
+                name: "ONYX",
                 artist_id: 1,
                 songs: [1]
             },
             2: {
                 id: 2,
-                title: "The Beginning: Cupid",
+                name: "The Beginning: Cupid",
                 artist_id: 2,
                 songs: [1]
             }
@@ -72,7 +72,7 @@
             2: {
                 id: 2,
                 name: "FIFTY-FIFTY",
-                ablums: [1]
+                albums: [1]
             }
         }
     },
