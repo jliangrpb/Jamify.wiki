@@ -16,70 +16,63 @@
         songs: {
             1: {
                 id: 1,
-                title: "DECIMATE",
+                name: "DECIMATE",
                 album_id: 1
             },
             2: {
                 id: 2,
-                title: "CUPID",
+                name: "CUPID",
                 album_id: 2
             }
         },
         playlists: {
             1: {
                 id: 1,
-                title: "STUCK",
+                title: "HEADBANG",
                 creator_id: 1
             },
             2: {
                 id: 2,
-                title: "YELLOW",
+                title: "UWU",
                 creator_id: 2
             }
         },
-        playlist_tracks: {
+        playlist_songs: {
             1: {
                 id: 1,
                 playlist_id: 1,
-                track_id: 1
+                song_id: 1
             },
             2: {
                 id: 2,
                 playlist_id: 1,
-                track_id: 2
-            }
-            3: {
-                id: 3,
-                playlist_id: 2,
-                track_id: 1
+                song_id: 2
             }
         },
         albums: {
             1: {
                 id: 1,
-                title: "GABRIEL",
+                title: "ONYX",
                 artist_id: 1,
-                year: 2022,
                 songs: [1]
             },
             2: {
                 id: 2,
-                title: "bleeding in sunset blvd.",
+                title: "The Beginning: Cupid",
                 artist_id: 2,
-                year: 2021,
                 songs: [1]
             }
         },
         artists: {
             1: {
                 id: 1,
-                name: "keshi",
+                name: "Excision",
                 albums: [1]
             },
             2: {
                 id: 2,
-                name: "John OFA Rhee",
-                ablums: [2]
+                name: "FIFTY-FIFTY",
+                ablums: [1]
             }
         }
     },
