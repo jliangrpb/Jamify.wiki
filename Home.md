@@ -2,7 +2,7 @@ Welcome to the Jamify wiki!
 
 # Proposal
 
-[Jamify Link](livelink)
+## [Jamify Link](livelink)
 
 [MVP List](MVP)
 
