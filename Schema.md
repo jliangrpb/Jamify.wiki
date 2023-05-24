@@ -21,9 +21,9 @@
 | `img_url`     | string    |                                |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
-* `user_id` is a foreign key pointing to `user`
+* `user_id` references `user`
 * `belongs_to user`
-* `has_many songs`
+* `has_many playlist_songs`
 
 ## `songs`
 
@@ -32,24 +32,27 @@
 | `id`          | integer   | not null, primary key          |
 | `name`        | string    | not null                       |
 | `album_id`    | integer   | not null, indexed, foreign key |
+| `artist_id`   | integer   | not null, indexed, foreign key |
 | `song_url`    | string    | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
-* `album_id` is a foreign key pointing to an `album`
+* `album_id` references `album`
+* `artist_id` references `artists
 * `belongs_to album`
 * `belongs_to artists`
+* `has_many playlist_songs`
 
-## `playlist songs`
+## `playlist_songs`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| playlist_id | integer   | not null, indexed, foreign key |
-| song_id     | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-* `playlist_id` points to `playlists`
-* `song_id` points to `songs`
+| `id`          | integer   | not null, primary key          |
+| `playlist_id` | integer   | not null, indexed, foreign key |
+| `song_id`     | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+* `playlist_id` references `playlists`
+* `song_id` references `songs`
 * `belongs_to playlists`
 * `belongs_to songs`
 
@@ -57,13 +60,13 @@
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| name        | string    | not null, indexed              |
-| artist_id   | integer   | not null, indexed, foreign key |
-| img_url     | string    |                                |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-* `artist_id` points to `artists`
+| `id`          | integer   | not null, primary key          |
+| `name`        | string    | not null, indexed              |
+| `artist_id`   | integer   | not null, indexed, foreign key |
+| `img_url`     | string    |                                |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+* `artist_id` references `artist`
 * `belongs_to artist`
 * `has_many songs`
 
@@ -71,10 +74,10 @@
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    | not null, indexed     |
-| img_url     | string    |                       |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| `id`          | integer   | not null, primary key |
+| `name`        | string    | not null, indexed     |
+| `img_url`     | string    |                       |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
 * `has_many albums`
 * `has_many songs through albums` 
