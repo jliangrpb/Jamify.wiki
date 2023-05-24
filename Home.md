@@ -4,12 +4,12 @@ Welcome to the Jamify wiki!
 
 ## [Jamify Link](livelink)
 
-[MVP List](MVP)
+* [MVP List](MVP)
 
-[Schema](Schema)
+* [Schema](Schema)
 
-[Sample State](SampleState)
+* [Sample State](SampleState)
 
-[Backend Routes](BackendRoutes)
+* [Backend Routes](BackendRoutes)
 
-[Frontend Routes](FrontendRoutes)
+* [Frontend Routes](FrontendRoutes)
