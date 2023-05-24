@@ -1,32 +1,31 @@
  `/` 
- * Splash Page
+* `Splash Page`
 
-`/login` : 
+`/login` 
+* `SessionForm`
 
-SessionForm
-/signup
+`/signup`
+* `SessionForm`
 
-UserForm
-/users/:userId
+`/users/:userId`
+* `ProfileComponent`
+* `PlaylistIndex`
 
-ProfileComponent
-PlaylistIndex
-/playlists/:id
+`/playlists/:id`
+* `PlaylistShow`
 
-PlaylistShow
-/search
+`/search`
+* `SearchForm`
+* `SearchIndex`
 
-SearchForm
-SearchIndex
-/albums
+`/albums`
+* `AlbumIndex`
 
-AlbumIndex
-/albums/:id
+`/albums/:id`
+* `AlbumShow`
 
-AlbumShow
-/artists
+`/artists`
+* `ArtistIndex`
 
-ArtistIndex
-/artists/:id
-
-ArtistShow
+`/artists/:id`
+* `ArtistShow`
